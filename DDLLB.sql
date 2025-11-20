@@ -2,7 +2,6 @@
 CREATE SCHEMA library
 
 
-
 ---CREACION DE ENTIDADES PRINCIPALES--
 ---TABLAS SIMPLES---
 
@@ -24,11 +23,12 @@ CREATE TABLE library.books (
 
 CREATE TABLE library.customers(
     id INT IDENTITY(1,1) PRIMARY KEY,
-    firs_name NVARCHAR(100) NOT NULL,
+    first_name NVARCHAR(100) NOT NULL,
     last_name NVARCHAR(100) NOT NULL,
     age INT NOT NULL,
     email NVARCHAR(100)  UNIQUE NOT NULL
 )
+
 
 CREATE TABLE library.genres(
     id INT IDENTITY(1,1) PRIMARY KEY,
